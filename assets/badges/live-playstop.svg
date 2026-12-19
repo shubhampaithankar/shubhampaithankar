@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="22" viewBox="0 0 200 22" role="img" aria-label="Live at playstop.pages.dev">
+<title>Live at playstop.pages.dev</title>
+<rect x="0.5" y="0.5" width="199" height="21" rx="4" fill="#1A0B2E" stroke="#22C55E" stroke-width="1"/>
+<circle cx="13.5" cy="11.0" r="3.5" fill="#22C55E"/>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" dominant-baseline="central">
+<text x="23.0" y="11.5" fill="#B9A9D9" letter-spacing="0.5">LIVE</text>
+<text x="71.4" y="11.5" fill="#22C55E" font-weight="bold">playstop.pages.dev</text>
+</g>
+<line x1="61.4" y1="5" x2="61.4" y2="17" stroke="#22C55E" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
