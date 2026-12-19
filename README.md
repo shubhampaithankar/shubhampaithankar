@@ -19,6 +19,8 @@ Full-stack engineer at Guestara (React, Next.js, Node, MongoDB), since October 2
 - UIDAI and OCR identity verification, verification time down 60%
 - Rebuilt the guest-messaging (journey) module: killed missed and duplicate sends, scheduled campaigns reliable at scale
 
+Also one of four core members of [Revenantz](https://revenantz.net), a CS2 gaming community, since November 2026. I built its Discord bot, the admin dashboard for managing the bot, players, support tickets and staff, the Tebex store integration, and the landing site for the store, ranks and servers. Player login for in-store purchases is next.
+
 ### Flagship
 
 **[PlayStop](https://github.com/shubhampaithankar/PlayStop)** <a href="https://playstop.pages.dev"><img alt="Live at playstop.pages.dev" src="assets/badges/live-playstop.svg" height="22"></a>
